@@ -27,8 +27,9 @@ Fashion-MNIST — Zalando Research, MIT lisansı: https://github.com/zalandorese
 
 ```
 data/
-├── FashionMNIST/raw/          ← resmî dosyalar (.gz), Zalando deposundakilerle aynı
-│   ├── train-images-idx3-ubyte.gz   train-labels-idx1-ubyte.gz
+├── FashionMNIST/raw/          ← resmî dosyalar (.gz), Zalando deposundakilerle bayt bayt aynı
+│   ├── train-images-idx3-ubyte.gz.part1 / .part2   (GitHub’ın 25 MB web sınırı nedeniyle iki parça)
+│   ├── train-labels-idx1-ubyte.gz
 │   └── t10k-images-idx3-ubyte.gz    t10k-labels-idx1-ubyte.gz
 └── dataset_indices.npz        ← ortak bölünme (train_indices 54.000, val_indices 6.000, train_25_indices 13.500)
 ```
@@ -36,9 +37,15 @@ data/
 Açılmış dosyaların SHA256 özetleri (not defterlerinin `split_manifest.json` kaydıyla aynı):
 `train-images` c59f468a…, `train-labels` bad3541b…, `t10k-images` 5b4141f0…, `t10k-labels` 0402a96d….
 
-`.gz` dosyalarını torchvision’ın beklediği biçimde açmak için (internet gerekmez, yerel dosyaları kullanır):
+Önce iki parçayı birleştirin, sonra `.gz` dosyalarını torchvision’ın beklediği biçimde açın (internet gerekmez, yerel dosyalar kullanılır):
 
 ```python
+from pathlib import Path
+raw = Path("data/FashionMNIST/raw")
+parts = [raw / "train-images-idx3-ubyte.gz.part1", raw / "train-images-idx3-ubyte.gz.part2"]
+(raw / "train-images-idx3-ubyte.gz").write_bytes(b"".join(p.read_bytes() for p in parts))
+# SHA256 (birleşik .gz): 3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84
+
 from torchvision import datasets
 datasets.FashionMNIST("data", train=True, download=True)
 datasets.FashionMNIST("data", train=False, download=True)
