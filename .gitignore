@@ -1,0 +1,6 @@
+# Model agirliklari ve gecici dosyalar depoya eklenmez (veri seti data/ klasorunde yer alir)
+*.pth
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+data/FashionMNIST/raw/*-ubyte
