@@ -1,0 +1,10 @@
+# Google Colab session used for the final runs (Python 3.13, CUDA build of PyTorch on a Tesla T4).
+# In Colab these packages are already installed; locally install the matching PyTorch build for your machine first.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
+# Model A's original training runs: local Jupyter, CPU build torch 2.15.0 / torchvision 0.29.2 (see the notebook 1 header).
