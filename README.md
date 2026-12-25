@@ -5,19 +5,21 @@ Ekip: **Youmna Hawaj (22040301162)** · **Fatima Sams ALdien (22040301182)**
 
 **Araştırma sorusu:** Fashion-MNIST veri setinde aktarım öğrenmesi, sıfırdan eğitilen CNN modeline göre özellikle sınırlı eğitim verisi kullanıldığında daha yüksek sınıflandırma performansı sağlar mı?
 
-- Rapor: [`YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_ProjectReport.pdf`](YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_ProjectReport.pdf)
-- Sunum (PowerPoint): [`YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.pptx`](YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.pptx)
-- Sunum videosu (MP4): `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.mp4`
+Dosyalar, yönergedeki adlandırmaya göre her üyenin kendi adı ve numarasıyla adlandırılmıştır.
+
+- Rapor: [`YoumnaHawaj_22040301162_StyleVision_FET312_ProjectReport.pdf`](YoumnaHawaj_22040301162_StyleVision_FET312_ProjectReport.pdf) · [`FatimaSamsALdien_22040301182_StyleVision_FET312_ProjectReport.pdf`](FatimaSamsALdien_22040301182_StyleVision_FET312_ProjectReport.pdf) (aynı ortak rapor)
+- Sunum (PowerPoint): [`YoumnaHawaj_22040301162_StyleVision_FET312_Presentation.pptx`](YoumnaHawaj_22040301162_StyleVision_FET312_Presentation.pptx) · [`FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.pptx`](FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.pptx) (aynı ortak sunum)
+- Sunum videosu (MP4): `YoumnaHawaj_22040301162_StyleVision_FET312_Presentation.mp4`
 - YouTube: <YouTube bağlantısı eklenecek>
 
 ## Depo içeriği
 
 | Dosya | İçerik | Yazan |
 |---|---|---|
-| `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_1.ipynb` | Veri, kaydedilmiş bölünme, veri keşfi, çoğunluk ve MLP temel modelleri, A modeli (CNN), öğrenme oranı ayarı, %25/%100 × 3 tohum, test ve hata analizi | Youmna Hawaj |
-| `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_2.ipynb` | B modeli: ImageNet ön eğitimli ResNet-18, B1 (yalnızca başlık), B2 (layer4 + başlık), B3 (tüm ağ), öğrenme oranı denemeleri, 18 çalıştırma, kilitli tek seferlik test, hata analizi, ortak karşılaştırma tablosu | Fatima Sams ALdien |
-| `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_1.py`, `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_2.py` | Not defterlerinin Python karşılıkları | |
-| `YoumnaHawaj_22040301162_FatimaSamsALdien_22040301182_StyleVision_FET312_Presentation.pptx` | PowerPoint sunumu (konuşmacı notlarında anlatım metni) | Ekip |
+| `YoumnaHawaj_22040301162_StyleVision_FET312_1.ipynb` | Veri, kaydedilmiş bölünme, veri keşfi, çoğunluk ve MLP temel modelleri, A modeli (CNN), öğrenme oranı ayarı, %25/%100 × 3 tohum, test ve hata analizi | Youmna Hawaj |
+| `FatimaSamsALdien_22040301182_StyleVision_FET312_2.ipynb` | B modeli: ImageNet ön eğitimli ResNet-18, B1 (yalnızca başlık), B2 (layer4 + başlık), B3 (tüm ağ), öğrenme oranı denemeleri, 18 çalıştırma, kilitli tek seferlik test, hata analizi, ortak karşılaştırma tablosu | Fatima Sams ALdien |
+| `YoumnaHawaj_22040301162_StyleVision_FET312_1.py`, `FatimaSamsALdien_22040301182_StyleVision_FET312_2.py` | Not defterlerinin Python karşılıkları | Youmna Hawaj, Fatima Sams ALdien |
+| `…_ProjectReport.pdf`, `…_Presentation.pptx` | Ortak rapor ve PowerPoint sunumu (konuşmacı notlarında anlatım metni), her üyenin adıyla birer kopya | Ekip |
 | `data/` | Kullanılan veri seti: Fashion-MNIST ham dosyaları ve ortak bölünme `dataset_indices.npz` | |
 | `requirements.txt` | Kütüphane sürümleri | |
 
